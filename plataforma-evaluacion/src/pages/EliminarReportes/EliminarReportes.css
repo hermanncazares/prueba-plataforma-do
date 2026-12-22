@@ -1,0 +1,475 @@
+.elim-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.elim-main {
+  flex: 1;
+  padding: 44px 24px;
+  max-width: 1180px;
+  margin: 0 auto;
+  width: 100%;
+  text-align: center;
+  animation: elim-entrar 3s ease;
+}
+
+@keyframes elim-entrar {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.elim-subtitulo {
+  position: relative;
+  display: inline-block;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  color: #c0392b;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+}
+
+.elim-subtitulo::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 54px;
+  height: 4px;
+  border-radius: 3px;
+  background: #c0392b;
+}
+
+.elim-advertencia {
+  max-width: 620px;
+  margin: 0 auto 28px;
+  padding: 13px 20px;
+  background: #fdecea;
+  border-left: 4px solid #c0392b;
+  border-radius: 8px;
+  font-size: 11.5px;
+  line-height: 1.55;
+  color: #a82424;
+  text-align: left;
+}
+
+/* ---------- Filtros ---------- */
+
+.elim-filtros {
+  padding: 22px;
+  margin-bottom: 22px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 3px 16px rgba(4, 55, 117, 0.1);
+  text-align: left;
+}
+
+.elim-filtros-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 16px 20px;
+}
+
+.elim-campo {
+  display: flex;
+  flex-direction: column;
+}
+
+.elim-campo label {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #6b7a90;
+  margin-bottom: 7px;
+}
+
+.elim-campo select {
+  width: 100%;
+  padding: 9px 11px;
+  border: 1px solid #d9e1ec;
+  border-radius: 9px;
+  font-size: 12.5px;
+  background: #ffffff;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.elim-campo select:focus {
+  border-color: #1e7fd4;
+  box-shadow: 0 0 0 3px rgba(30, 127, 212, 0.15);
+}
+
+.elim-filtros-acciones {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #eef2f7;
+}
+
+.elim-btn-limpiar {
+  padding: 9px 22px;
+  background: #ffffff;
+  color: #5a6678;
+  border: 1px solid #d9e1ec;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.elim-btn-limpiar:hover {
+  background: #f2f5f9;
+}
+
+.elim-btn-consultar {
+  padding: 9px 28px;
+  background: linear-gradient(120deg, #043775 0%, #1e7fd4 100%);
+  background-size: 180% 100%;
+  background-position: 0% 0%;
+  color: #ffffff;
+  border: none;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(30, 127, 212, 0.32);
+  transition: background-position 0.45s ease, transform 0.2s ease;
+}
+
+.elim-btn-consultar:hover:not(:disabled) {
+  background-position: 100% 0%;
+  transform: translateY(-2px);
+}
+
+.elim-btn-consultar:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* ---------- Tabla ---------- */
+
+.elim-total {
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  color: #6b7a90;
+  margin-bottom: 12px;
+}
+
+.elim-tabla-scroll {
+  overflow-x: auto;
+  border-radius: 12px;
+  box-shadow: 0 3px 16px rgba(4, 55, 117, 0.1);
+}
+
+.elim-tabla {
+  width: 100%;
+  min-width: 1050px;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #ffffff;
+}
+
+.elim-tabla th {
+  background: linear-gradient(120deg, #7a2318 0%, #c0392b 100%);
+  color: #ffffff;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  text-align: left;
+  padding: 11px 10px;
+  white-space: nowrap;
+}
+
+.elim-tabla td {
+  padding: 10px;
+  font-size: 11px;
+  border-bottom: 1px solid #eef2f7;
+  background: #ffffff;
+  transition: background 0.18s;
+}
+
+.elim-tabla tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.elim-tabla tbody tr:hover td {
+  background: #fdf6f5;
+}
+
+.elim-td-id {
+  font-family: monospace;
+  font-weight: 700;
+  color: #8a97a8;
+}
+
+.elim-td-nombre {
+  font-weight: 600;
+  color: #1a1a1a;
+  white-space: nowrap;
+}
+
+.elim-td-calif {
+  font-weight: 700;
+  color: #043775;
+}
+
+.elim-td-fecha {
+  color: #8a97a8;
+  white-space: nowrap;
+}
+
+.elim-badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 10px;
+  font-size: 8.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.estado-abierto {
+  background: #e5f3e2;
+  color: #1f5a16;
+}
+
+.estado-cerrado {
+  background: #e8ebf0;
+  color: #5a6678;
+}
+
+.elim-btn-abrir {
+  padding: 5px 15px;
+  background: #ffffff;
+  border: 1px solid #043775;
+  border-radius: 14px;
+  font-size: 10px;
+  font-weight: 600;
+  color: #043775;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.elim-btn-abrir:hover {
+  background: #e4edf8;
+}
+
+.elim-btn-eliminar {
+  padding: 5px 15px;
+  background: #ffffff;
+  border: 1px solid #e3b4ae;
+  border-radius: 14px;
+  font-size: 10px;
+  font-weight: 700;
+  color: #c0392b;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.elim-btn-eliminar:hover {
+  background: #fdecea;
+  border-color: #c0392b;
+}
+
+/* ---------- Estados y mensajes ---------- */
+
+.elim-vacio {
+  max-width: 420px;
+  margin: 40px auto 0;
+  padding: 30px 26px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(4, 55, 117, 0.07);
+}
+
+.elim-vacio-titulo {
+  font-size: 15px;
+  font-weight: 700;
+  color: #043775;
+  margin-bottom: 8px;
+}
+
+.elim-vacio-texto {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #8a97a8;
+}
+
+.elim-exito,
+.elim-error {
+  display: inline-block;
+  padding: 11px 20px;
+  margin-bottom: 20px;
+  font-size: 12px;
+  border-radius: 20px;
+}
+
+.elim-exito {
+  color: #1f5a16;
+  background: #e5f3e2;
+}
+
+.elim-error {
+  color: #a82424;
+  background: #fdecea;
+}
+
+/* ---------- Modales ---------- */
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(10, 30, 60, 0.5);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  animation: elim-fade 0.2s ease;
+}
+
+@keyframes elim-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-caja {
+  width: 330px;
+  padding: 26px 24px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 40px rgba(4, 55, 117, 0.3);
+  text-align: center;
+  animation: elim-subir 0.25s ease;
+}
+
+@keyframes elim-subir {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.modal-caja-ancha {
+  width: 410px;
+}
+
+.modal-titulo-alerta {
+  font-size: 15px;
+  font-weight: 700;
+  color: #c0392b;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #f2d6d2;
+}
+
+.modal-texto {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+}
+
+.modal-aviso {
+  font-size: 11px;
+  line-height: 1.45;
+  color: #8a97a8;
+  margin-bottom: 22px;
+}
+
+.modal-input {
+  width: 100%;
+  margin: 16px 0 8px;
+  padding: 11px 14px;
+  border: 1px solid #d9e1ec;
+  border-radius: 9px;
+  font-size: 14px;
+  text-align: center;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.modal-input:focus {
+  border-color: #c0392b;
+  box-shadow: 0 0 0 3px rgba(192, 57, 43, 0.12);
+}
+
+.modal-input::placeholder {
+  color: #c4ccd6;
+  font-size: 12px;
+}
+
+.modal-error {
+  font-size: 11px;
+  color: #a82424;
+  margin-bottom: 10px;
+}
+
+.modal-botones {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.modal-btn-si {
+  padding: 9px 26px;
+  background: #c0392b;
+  color: #ffffff;
+  border: none;
+  border-radius: 22px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(192, 57, 43, 0.3);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.modal-btn-si:hover:not(:disabled) {
+  background: #a83224;
+  transform: translateY(-2px);
+}
+
+.modal-btn-si:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.modal-btn-no {
+  padding: 9px 26px;
+  background: #ffffff;
+  color: #5a6678;
+  border: 1px solid #d9e1ec;
+  border-radius: 22px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.modal-btn-no:hover {
+  background: #f2f5f9;
+}

@@ -1,0 +1,151 @@
+.menu-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-main {
+  flex: 1;
+  padding: 44px 20px;
+  text-align: center;
+  animation: menu-entrar 3s ease;
+}
+
+
+@keyframes menu-entrar {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- Títulos ---------- */
+
+.menu-bienvenida {
+  display: inline-block;
+  padding: 7px 22px;
+  margin-bottom: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #043775;
+  background: rgba(255, 255, 255, 0.75);
+  border-radius: 22px;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 2px 10px rgba(4, 55, 117, 0.1);
+}
+
+.menu-subtitulo {
+  position: relative;
+  display: inline-block;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  color: #043775;
+  margin-bottom: 38px;
+  padding-bottom: 14px;
+}
+
+/* Barra decorativa bajo el título */
+.menu-subtitulo::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 54px;
+  height: 4px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #1e7fd4 0%, #bbd43a 100%);
+}
+
+/* ---------- Botones ---------- */
+
+.menu-grid {
+  display: grid;
+  gap: 20px;
+  justify-content: center;
+}
+
+.menu-boton {
+  position: relative;
+  width: 160px;
+  height: 88px;
+  border: none;
+  border-radius: 44px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  overflow: hidden;
+  background: linear-gradient(120deg, #043775 0%, #1e7fd4 50%, #43b4f5 100%);
+  background-size: 200% 100%;
+  background-position: 0% 0%;
+  box-shadow: 0 6px 18px rgba(30, 127, 212, 0.35);
+  transition: background-position 0.5s ease, transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.menu-boton:hover {
+  background-position: 100% 0%;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 26px rgba(30, 127, 212, 0.5);
+}
+
+.menu-boton:active {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(30, 127, 212, 0.4);
+}
+
+/* Destello que cruza el botón al pasar el cursor */
+.menu-boton::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -70%;
+  width: 55%;
+  height: 100%;
+  background: linear-gradient(
+    100deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.35) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-20deg);
+  transition: left 0.6s ease;
+}
+
+.menu-boton:hover::after {
+  left: 130%;
+}
+
+.menu-boton:focus-visible {
+  outline: 3px solid #bbd43a;
+  outline-offset: 3px;
+}
+
+.menu-frase {
+  max-width: 480px;
+  margin: 0 auto 22px;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.5;
+  color: #043775;
+  opacity: 0.85;
+  animation: menu-frase-entrar 0.6s ease;
+}
+
+@keyframes menu-frase-entrar {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 0.85;
+    transform: translateY(0);
+  }
+}

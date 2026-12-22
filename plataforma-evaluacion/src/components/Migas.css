@@ -1,0 +1,85 @@
+.migas {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 22px;
+  text-align: left;
+}
+
+.migas-volver {
+  flex-shrink: 0;
+  padding: 7px 16px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #d9e1ec;
+  border-radius: 18px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #043775;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+  transition: background 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.migas-volver:hover {
+  background: #e4edf8;
+  border-color: #1e7fd4;
+  transform: translateX(-2px);
+}
+
+.migas-lista {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.migas-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.migas-enlace {
+  padding: 2px 4px;
+  background: none;
+  border: none;
+  font-size: 11px;
+  font-weight: 500;
+  color: #6b7a90;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.migas-enlace:hover {
+  color: #043775;
+  background: rgba(228, 237, 248, 0.8);
+}
+
+.migas-separador {
+  font-size: 11px;
+  color: #c4ccd6;
+}
+
+.migas-actual {
+  padding: 2px 4px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #043775;
+}
+
+/* En pantallas angostas solo queda el botón Volver. */
+@media (max-width: 560px) {
+  .migas-lista {
+    display: none;
+  }
+}
+
+@media print {
+  .migas {
+    display: none !important;
+  }
+}

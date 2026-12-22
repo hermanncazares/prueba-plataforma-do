@@ -1,0 +1,276 @@
+.eval-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  }
+
+.eval-main {
+  flex: 1;
+  padding: 32px 24px;
+  max-width: 880px;
+  margin: 0 auto;
+  width: 100%;
+  animation: menu-entrar 3s ease;
+}
+
+@keyframes menu-entrar {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.eval-subtitulo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #043775;
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+/* ---------- Formulario ---------- */
+
+.eval-card {
+  max-width: 420px;
+  margin: 0 auto 40px;
+  padding: 24px;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 3px 16px rgba(4, 55, 117, 0.1);
+}
+
+.eval-card-titulo {
+  font-size: 11px;
+  font-weight: 700;
+  color: #6b7a90;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #eef2f7;
+}
+
+.eval-campo {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+.eval-campo label {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #6b7a90;
+  margin-bottom: 7px;
+}
+
+.eval-campo select {
+  padding: 10px 12px;
+  border: 1px solid #d9e1ec;
+  border-radius: 9px;
+  font-size: 13px;
+  background: #ffffff;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.eval-campo select:hover:not(:disabled) {
+  border-color: #9bb8d9;
+}
+
+.eval-campo select:focus {
+  border-color: #1e7fd4;
+  box-shadow: 0 0 0 3px rgba(30, 127, 212, 0.15);
+}
+
+.eval-campo select:disabled {
+  background: #f4f6f9;
+  color: #a0aab8;
+  cursor: not-allowed;
+}
+
+.eval-nota {
+  margin-top: 7px;
+  font-size: 10.5px;
+  color: #8a97a8;
+  line-height: 1.4;
+}
+
+.eval-error {
+  padding: 9px 14px;
+  font-size: 11.5px;
+  color: #a82424;
+  background: #fdecea;
+  border-radius: 8px;
+  margin-bottom: 14px;
+}
+
+.eval-exito {
+  padding: 9px 14px;
+  font-size: 11.5px;
+  color: #1f5a16;
+  background: #e5f3e2;
+  border-radius: 8px;
+  margin-bottom: 14px;
+}
+
+/* El degradado se desliza al pasar el cursor. */
+.eval-boton {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(120deg, #043775 0%, #1e7fd4 55%, #43b4f5 100%);
+  background-size: 200% 100%;
+  background-position: 0% 0%;
+  color: #ffffff;
+  border: none;
+  border-radius: 24px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  box-shadow: 0 5px 16px rgba(30, 127, 212, 0.32);
+  transition: background-position 0.5s ease, transform 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.eval-boton:hover:not(:disabled) {
+  background-position: 100% 0%;
+  transform: translateY(-2px);
+  box-shadow: 0 9px 24px rgba(30, 127, 212, 0.45);
+}
+
+.eval-boton:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.eval-boton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* ---------- Lista de reportes ---------- */
+
+.eval-lista-titulo {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #6b7a90;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  margin-bottom: 14px;
+}
+
+.eval-lista-periodo {
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0;
+  color: #a0aab8;
+}
+
+.eval-tabla {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 3px 16px rgba(4, 55, 117, 0.1);
+}
+
+.eval-tabla th {
+  background: linear-gradient(120deg, #043775 0%, #1e7fd4 100%);
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-align: left;
+  padding: 12px 14px;
+}
+
+.eval-tabla td {
+  padding: 12px 14px;
+  font-size: 12px;
+  border-bottom: 1px solid #eef2f7;
+  background: #ffffff;
+  transition: background 0.18s;
+}
+
+.eval-tabla tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.eval-tabla tbody tr:hover td {
+  background: #f4f8fd;
+}
+
+.eval-td-nombre {
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.eval-td-calif {
+  font-weight: 700;
+  font-size: 13px;
+  color: #043775;
+}
+
+.eval-estado {
+  display: inline-block;
+  padding: 3px 11px;
+  border-radius: 12px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.estado-abierto {
+  background: #e5f3e2;
+  color: #1f5a16;
+}
+
+.estado-cerrado {
+  background: #e8ebf0;
+  color: #5a6678;
+}
+
+/* Mismo tratamiento que el botón principal, en versión compacta. */
+.eval-btn-abrir {
+  padding: 6px 18px;
+  background: linear-gradient(120deg, #043775 0%, #1e7fd4 100%);
+  background-size: 180% 100%;
+  background-position: 0% 0%;
+  color: #ffffff;
+  border: none;
+  border-radius: 16px;
+  font-size: 10.5px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(30, 127, 212, 0.28);
+  transition: background-position 0.4s ease, transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.eval-btn-abrir:hover {
+  background-position: 100% 0%;
+  transform: translateY(-1px);
+  box-shadow: 0 5px 14px rgba(30, 127, 212, 0.4);
+}
+
+.eval-badge-heredado {
+  display: block;
+  margin-top: 3px;
+  font-size: 9px;
+  font-weight: 500;
+  color: #8a6314;
+}

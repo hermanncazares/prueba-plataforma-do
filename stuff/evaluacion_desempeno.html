@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Evaluación de Desempeño · GROLE</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<div class="hoja">
+
+  <header class="encabezado">
+ <!--    <div class="logo">
+      <span class="marca">GROLE</span>
+      <span class="campo"></span>
+    </div> -->
+    <div class="titulo">
+      <h1>EVALUACIÓN DE DESEMPEÑO</h1>
+      <div class="sub">Colaboradores Administrativos</div>
+    </div>
+    <div class="rh">Recursos Humanos</div>
+  </header>
+
+  <div class="cuerpo">
+
+    <div class="seccion-titulo">Datos Generales</div>
+    <div class="datos">
+      <div class="campo-dato"><label>Nombre del colaborador</label><input type="text"></div>
+      <div class="campo-dato"><label>Puesto / Cargo</label><input type="text"></div>
+      <div class="campo-dato"><label>Área / Departamento</label><input type="text"></div>
+      <div class="campo-dato"><label>Periodo evaluado</label><input type="text"></div>
+      <div class="campo-dato"><label>Fecha</label><input type="text"></div>
+      <div class="campo-dato"><label>Evaluador (jefe directo)</label><input type="text"></div>
+      <div class="campo-dato"><label>Firma del evaluador</label><input type="text"></div>
+    </div>
+
+    <div class="seccion-titulo">Escala de Calificación</div>
+    <div class="escala">
+      <div class="nivel n1"><div class="n-tit">1 – Insuficiente</div><div class="n-desc">No cumple con los requisitos mínimos.</div></div>
+      <div class="nivel n2"><div class="n-tit">2 – Necesita mejora</div><div class="n-desc">Cumple parcialmente, requiere apoyo.</div></div>
+      <div class="nivel n3"><div class="n-tit">3 – Satisfactorio</div><div class="n-desc">Cumple con lo esperado.</div></div>
+      <div class="nivel n4"><div class="n-tit">4 – Bueno</div><div class="n-desc">Supera frecuentemente las expectativas.</div></div>
+      <div class="nivel n5"><div class="n-tit">5 – Excelente</div><div class="n-desc">Supera consistentemente, es referente.</div></div>
+    </div>
+
+    <div class="seccion-titulo">Resultados <span class="peso">Peso: 80%</span></div>
+    <table class="tabla-resultados">  
+      <thead class="azul">
+        <tr>
+          <th>Objetivo</th><th>Meta establecida</th><th>Resultado real</th><th>% Cumplimiento</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Objetivo 1</td><td class="celda-input"><input type="text"></td><td class="celda-input"><input type="text"></td><td class="celda-input"><input type="text"></td></tr>
+        <tr><td>Objetivo 2</td><td class="celda-input"><input type="text"></td><td class="celda-input"><input type="text"></td><td class="celda-input"><input type="text"></td></tr>
+        <tr><td>Objetivo 3</td><td class="celda-input"><input type="text"></td><td class="celda-input"><input type="text"></td><td class="celda-input"><input type="text"></td></tr>
+        <tr><td>Objetivo 4</td><td class="celda-input"><input type="text"></td><td class="celda-input"><input type="text"></td><td class="celda-input"><input type="text"></td></tr>
+        <tr><td>Objetivo 5</td><td class="celda-input"><input type="text"></td><td class="celda-input"><input type="text"></td><td class="celda-input"><input type="text"></td></tr>
+      </tbody>
+    </table>
+
+    <div class="seccion-titulo">Comportamientos / Competencias <span class="peso">Peso: 20%</span></div>
+    <table class="tabla-comp">
+      <thead class="verde">
+        <tr><th>Criterio</th><th>Descripción</th><th>Calificación (1 – 5)</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="crit">Trabajo en equipo</td>
+          <td class="desc">Colabora activamente, apoya a compañeros y contribuye al logro grupal.</td>
+          <td class="calif">
+            <div class="radios">
+              <label><input type="radio" name="c_equipo">1</label>
+              <label><input type="radio" name="c_equipo">2</label>
+              <label><input type="radio" name="c_equipo">3</label>
+              <label><input type="radio" name="c_equipo">4</label>
+              <label><input type="radio" name="c_equipo">5</label>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="crit">Resolución de problemas</td>
+          <td class="desc">Identifica causas, propone soluciones efectivas y actúa con criterio.</td>
+          <td class="calif">
+            <div class="radios">
+              <label><input type="radio" name="c_problemas">1</label>
+              <label><input type="radio" name="c_problemas">2</label>
+              <label><input type="radio" name="c_problemas">3</label>
+              <label><input type="radio" name="c_problemas">4</label>
+              <label><input type="radio" name="c_problemas">5</label>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="crit">Orientación a resultados</td>
+          <td class="desc">Se enfoca en alcanzar metas con calidad y dentro de los plazos establecidos.</td>
+          <td class="calif">
+            <div class="radios">
+              <label><input type="radio" name="c_resultados">1</label>
+              <label><input type="radio" name="c_resultados">2</label>
+              <label><input type="radio" name="c_resultados">3</label>
+              <label><input type="radio" name="c_resultados">4</label>
+              <label><input type="radio" name="c_resultados">5</label>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="crit">Comunicación</td>
+          <td class="desc">Expresa ideas con claridad, escucha activamente y se comunica de forma asertiva.</td>
+          <td class="calif">
+            <div class="radios">
+              <label><input type="radio" name="c_comunicacion">1</label>
+              <label><input type="radio" name="c_comunicacion">2</label>
+              <label><input type="radio" name="c_comunicacion">3</label>
+              <label><input type="radio" name="c_comunicacion">4</label>
+              <label><input type="radio" name="c_comunicacion">5</label>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="crit">Liderazgo</td>
+          <td class="desc">Guía, motiva e influye positivamente en su entorno para lograr objetivos comunes.</td>
+          <td class="calif">
+            <div class="radios">
+              <label><input type="radio" name="c_liderazgo">1</label>
+              <label><input type="radio" name="c_liderazgo">2</label>
+              <label><input type="radio" name="c_liderazgo">3</label>
+              <label><input type="radio" name="c_liderazgo">4</label>
+              <label><input type="radio" name="c_liderazgo">5</label>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="seccion-titulo">Resumen de Calificación</div>
+    <table class="tabla-resumen">
+      <thead class="azul">
+        <tr><th>Dimensión</th><th>Peso</th><th>Promedio obtenido (1–5)</th><th>Puntaje ponderado</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Resultados</td><td class="peso-col">80%</td><td class="celda-input"><input type="text"></td><td class="celda-input"><input type="text"></td></tr>
+        <tr><td>Comportamientos / Competencias</td><td class="peso-col">20%</td><td class="celda-input"><input type="text"></td><td class="celda-input"><input type="text"></td></tr>
+        <tr class="final-row"><td>Calificación final</td><td class="peso-col" style="color:rgba(255,255,255,.85)">100%</td><td></td><td class="celda-input"><input type="text"></td></tr>
+      </tbody>
+    </table>
+
+    <div class="nivel-final">
+      <div class="nf-tit">Nivel de desempeño final</div>
+      <div class="nf-opciones">
+        <label class="nf-opcion"><input type="checkbox" name="nivel_final"><span>Bajo desempeño<span class="nf-rango">&lt; 2.5</span></span></label>
+        <label class="nf-opcion"><input type="checkbox" name="nivel_final"><span>Desempeño esperado<span class="nf-rango">2.5 – 3.4</span></span></label>
+        <label class="nf-opcion"><input type="checkbox" name="nivel_final"><span>Alto desempeño<span class="nf-rango">3.5 – 4.4</span></span></label>
+        <label class="nf-opcion"><input type="checkbox" name="nivel_final"><span>Sobresaliente<span class="nf-rango">4.5 – 5.0</span></span></label>
+      </div>
+    </div>
+
+    <div class="seccion-titulo">Comentarios y Plan de Desarrollo</div>
+    <div class="bloque-coment">
+      <div class="bc-tit">Comentarios del colaborador</div>
+      <div class="bc-hint">Espacio para que el colaborador exprese su perspectiva sobre su desempeño en el periodo.</div>
+      <textarea></textarea>
+    </div>
+    <div class="bloque-coment">
+      <div class="bc-tit">Comentarios del jefe directo</div>
+      <div class="bc-hint">Retroalimentación del evaluador: logros, áreas de mejora y observaciones relevantes.</div>
+      <textarea></textarea>
+    </div>
+    <div class="bloque-coment">
+      <div class="bc-tit">Plan de desarrollo</div>
+      <div class="bc-hint">Acciones concretas, capacitaciones o metas de crecimiento acordadas para el siguiente periodo.</div>
+      <textarea></textarea>
+    </div>
+
+    <div class="pie">Este documento es confidencial. Uso exclusivo de Recursos Humanos y el área correspondiente.</div>
+
+  </div>
+</div>
+</body>
+</html>

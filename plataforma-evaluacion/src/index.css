@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  color: #1a1a1a;
+  background-image: url("./assets/background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+.app-header {
+  background: linear-gradient(90deg, #1e7fd4 0%, #0a4fa0 50%, #043775 100%);
+  padding: 24px;
+  display:  flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+}
+
+.app-logo {
+  height: 130px;
+  width: auto;
+}
+
+.app-header-titulo {
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 700;
+}

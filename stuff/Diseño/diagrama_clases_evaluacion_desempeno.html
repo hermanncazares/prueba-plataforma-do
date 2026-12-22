@@ -1,0 +1,109 @@
+<h2 class="sr-only">Diagrama de clases UML del sistema de evaluación de desempeño: Person, Account, Report, Period, Objective, Competency y Comment con sus atributos y relaciones.</h2>
+<style>
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+#cd{padding:8px 0}
+#cd svg{max-width:100%;height:auto}
+</style>
+<div id="cd"></div>
+<script type="module">
+import mermaid from 'https://esm.sh/mermaid@11/dist/mermaid.esm.min.mjs';
+const dark = matchMedia('(prefers-color-scheme: dark)').matches;
+await document.fonts.ready;
+mermaid.initialize({
+  startOnLoad: false,
+  theme: 'base',
+  fontFamily: '"anthropic-sans", sans-serif',
+  themeVariables: {
+    darkMode: dark,
+    fontSize: '13px',
+    fontFamily: '"anthropic-sans", sans-serif',
+    lineColor: dark ? '#9c9a92' : '#73726c',
+    textColor: dark ? '#c2c0b6' : '#3d3d3a',
+  },
+});
+const { svg } = await mermaid.render('cd-svg', `classDiagram
+direction TB
+class Person {
+  -int idPerson
+  -String noEmployee
+  -String name
+  -String department
+  -String position
+  -int fkManager
+  +getName() String
+  +getTeam() List~Person~
+  +isManager() boolean
+}
+class Account {
+  -int idUser
+  -String user
+  -String password
+  -int fkPerson
+  +login(user, password) boolean
+  +changePassword(newPassword) void
+}
+class Report {
+  -int idReport
+  -String kpi
+  -double weightKpi
+  -boolean open
+  -double averageResults
+  -double scoreResults
+  -double averageConduct
+  -double scoreConduct
+  -double finalScore
+  -String finalPerformance
+  -boolean openBlockObjective
+  -boolean openBlockCompetency
+  -boolean openBlockComments
+  -int fkPersonWrite
+  -int fkPersonEvaluated
+  -int fkPeriod
+  +calculateResults() double
+  +calculateConduct() double
+  +calculateFinalScore() double
+  +close() void
+}
+class Period {
+  -int idPeriod
+  -String period
+  -Date openAt
+  -Date closeAt
+  +isOpen() boolean
+}
+class Objective {
+  -int idObjective
+  -int objectiveNumber
+  -String content
+  -String establishedGoal
+  -String realResult
+  -double accomplishment
+  -double weightObjective
+  -int fkReport
+  +calculateAccomplishment() double
+}
+class Competency {
+  -int idCompetency
+  -String competencyName
+  -String competencyDescription
+  -int competencyNumber
+  -double scoreCompetency
+  -int fkReport
+}
+class Comment {
+  -int idComment
+  -int commentNumber
+  -String content
+  -String commentType
+  -int fkReport
+}
+Account "1" --> "1" Person : belongs
+Person "1" --> "0..*" Person : manage
+Person "1" --> "0..*" Report : writes
+Person "1" --> "0..*" Report : is evaluated in
+Report "0..*" --> "1" Period : occurs in
+Report "1" *-- "0..*" Objective : include
+Report "1" *-- "0..*" Competency : include
+Report "1" *-- "0..*" Comment : include`);
+document.getElementById('cd').innerHTML = svg;
+</script>

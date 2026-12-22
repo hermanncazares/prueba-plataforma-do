@@ -1,0 +1,11 @@
+GESTIONAR REPORTES: 
+Menu de filtros
+AÑO: formato: Desempeño 2026-2027; Desempeño 2025-2026
+Colaborador: Nombre Completo. Todos.
+Reporte: Abierto. Cerrado
+
+
+-09 09 2026 haciendo frontEnd puro solamente. Faltan pantallas.
+-10 09 2026 realizando gestion supervisión. MODULO ADMIN.
+-10 09 2026 junta con armando. Revisar cambios en cuaderno.
+-17 09 2026 terminar modulos. Terminar bien pantalla de evaluación. 

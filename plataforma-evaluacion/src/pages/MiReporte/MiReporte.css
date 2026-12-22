@@ -1,0 +1,370 @@
+.mir-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.mir-main {
+  flex: 1;
+  padding: 44px 24px;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+  text-align: center;
+  animation: mir-entrar 3s ease;
+}
+
+@keyframes mir-entrar {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mir-subtitulo {
+  position: relative;
+  display: inline-block;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  color: #043775;
+  margin-bottom: 38px;
+  padding-bottom: 14px;
+}
+
+.mir-subtitulo::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 54px;
+  height: 4px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #1e7fd4 0%, #bbd43a 100%);
+}
+
+/* ---------- Secciones ---------- */
+
+.mir-seccion {
+  margin-bottom: 34px;
+  text-align: left;
+}
+
+.mir-seccion-titulo {
+  font-size: 11px;
+  font-weight: 700;
+  color: #6b7a90;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+/* ---------- Tarjeta destacada del periodo actual ---------- */
+
+.mir-destacado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 26px 28px;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 4px 20px rgba(4, 55, 117, 0.12);
+}
+
+.mir-destacado-abierto {
+  border-left: 5px solid #2e7d32;
+}
+
+.mir-destacado-cerrado {
+  border-left: 5px solid #8a97a8;
+}
+
+.mir-destacado-vacio {
+  border-left: 5px solid #d9a441;
+}
+
+.mir-destacado-info {
+  flex: 1;
+}
+
+.mir-destacado-periodo {
+  font-size: 21px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 9px 0 4px;
+}
+
+.mir-destacado-dato {
+  font-size: 11.5px;
+  color: #8a97a8;
+  margin-bottom: 8px;
+}
+
+.mir-destacado-nota {
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: #6b7a90;
+  max-width: 440px;
+}
+
+.mir-destacado-resultado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.mir-resultado-valor {
+  font-size: 32px;
+  font-weight: 700;
+  color: #043775;
+  line-height: 1;
+}
+
+/* ---------- Insignias ---------- */
+
+.mir-badge {
+  display: inline-block;
+  padding: 3px 11px;
+  border-radius: 12px;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.mir-badge-abierto {
+  background: #e5f3e2;
+  color: #1f5a16;
+}
+
+.mir-badge-cerrado {
+  background: #e8ebf0;
+  color: #4a5160;
+}
+
+.mir-badge-pendiente {
+  background: #fff6e5;
+  color: #8a6314;
+}
+
+.mir-nivel {
+  display: inline-block;
+  padding: 3px 11px;
+  border-radius: 12px;
+  font-size: 9.5px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.nivel-bajo {
+  background: #fdecea;
+  color: #a82424;
+}
+
+.nivel-esperado {
+  background: #fff6e5;
+  color: #8a6314;
+}
+
+.nivel-alto {
+  background: #e5f3e2;
+  color: #1f5a16;
+}
+
+/* ---------- Botones ---------- */
+
+.mir-btn-principal {
+  flex-shrink: 0;
+  padding: 13px 30px;
+  background: linear-gradient(120deg, #043775 0%, #1e7fd4 55%, #43b4f5 100%);
+  background-size: 200% 100%;
+  background-position: 0% 0%;
+  color: #ffffff;
+  border: none;
+  border-radius: 26px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  box-shadow: 0 5px 18px rgba(30, 127, 212, 0.34);
+  transition: background-position 0.5s ease, transform 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.mir-btn-principal:hover {
+  background-position: 100% 0%;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(30, 127, 212, 0.46);
+}
+
+.mir-btn-consultar {
+  padding: 7px 20px;
+  background: #ffffff;
+  border: 1px solid #043775;
+  border-radius: 18px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #043775;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.mir-btn-consultar:hover {
+  background: #e4edf8;
+}
+
+/* ---------- Aviso de evaluaciones pendientes ---------- */
+
+.mir-aviso-pendientes {
+  margin: 0 0 28px;
+  padding: 12px 18px;
+  background: #fff6e5;
+  border-left: 4px solid #d9a441;
+  border-radius: 8px;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: #8a6314;
+  text-align: left;
+}
+
+/* ---------- Tabla de periodos anteriores ---------- */
+
+.mir-tabla {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 3px 16px rgba(4, 55, 117, 0.1);
+}
+
+.mir-tabla th {
+  background: linear-gradient(120deg, #043775 0%, #1e7fd4 100%);
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-align: left;
+  padding: 12px 14px;
+}
+
+.mir-tabla td {
+  padding: 11px 14px;
+  font-size: 12px;
+  border-bottom: 1px solid #eef2f7;
+  background: #ffffff;
+  transition: background 0.18s;
+}
+
+.mir-tabla tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.mir-tabla tbody tr:hover td {
+  background: #f4f8fd;
+}
+
+/* Las evaluaciones abiertas se destacan con un fondo verdoso. */
+.mir-fila-abierta td {
+  background: #f7fcf6;
+}
+
+.mir-fila-abierta:hover td {
+  background: #eef8ec;
+}
+
+.mir-fila-abierta .mir-td-periodo {
+  font-weight: 700;
+}
+
+.mir-td-periodo {
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.mir-td-calif {
+  font-weight: 700;
+  color: #043775;
+}
+
+.mir-badge-tabla {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 10px;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.estado-abierto {
+  background: #e5f3e2;
+  color: #1f5a16;
+}
+
+.estado-cerrado {
+  background: #e8ebf0;
+  color: #5a6678;
+}
+
+.mir-btn-ver {
+  padding: 5px 16px;
+  background: #ffffff;
+  border: 1px solid #043775;
+  border-radius: 14px;
+  font-size: 10.5px;
+  font-weight: 600;
+  color: #043775;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.mir-btn-ver:hover {
+  background: #e4edf8;
+}
+
+/* ---------- Mensajes ---------- */
+
+.mir-error {
+  display: inline-block;
+  padding: 11px 20px;
+  font-size: 12px;
+  color: #a82424;
+  background: #fdecea;
+  border-radius: 20px;
+  margin-bottom: 24px;
+}
+
+.mir-sin-historial {
+  margin-top: 30px;
+  font-size: 12px;
+  color: #8a97a8;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 680px) {
+  .mir-destacado {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  .mir-destacado-nota {
+    max-width: none;
+  }
+
+  .mir-destacado-resultado {
+    flex-direction: row;
+    justify-content: center;
+  }
+}

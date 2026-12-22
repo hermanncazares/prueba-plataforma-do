@@ -1,0 +1,73 @@
+.app-footer {
+  margin-top: auto;
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(4px);
+  border-top: 1px solid #dde4ee;
+}
+
+.app-footer-contenido {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 22px 28px 16px;
+}
+
+.app-footer-bloque {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.app-footer-bloque-der {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.app-footer-titulo {
+  font-size: 12px;
+  font-weight: 700;
+  color: #043775;
+}
+
+.app-footer-dato {
+  font-size: 10.5px;
+  color: #8a97a8;
+}
+
+.app-footer-legal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 12px 28px 16px;
+  border-top: 1px solid #eef2f7;
+  text-align: center;
+}
+
+.app-footer-legal span {
+  font-size: 9.5px;
+  color: #a0aab8;
+}
+
+.app-footer-aviso {
+  font-style: italic;
+  max-width: 580px;
+  line-height: 1.4;
+}
+
+/* En pantallas angostas los dos bloques se apilan centrados. */
+@media (max-width: 640px) {
+  .app-footer-contenido {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .app-footer-bloque-der {
+    align-items: center;
+    text-align: center;
+  }
+}
